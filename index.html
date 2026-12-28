@@ -1,281 +1,153 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kousik Chowdhury | Full-Stack Developer</title>
-
-    <!-- PRIMARY SEO META (For Name Search) -->
-    <meta
-      name="description"
-      content="Kousik Chowdhury is a Full-Stack Developer & UI Architect specializing in React, Node.js, Cloud-Native Applications, and Web Components."
-    />
-    <meta
-      name="keywords"
-      content="Kousik Chowdhury, Full Stack Developer, React Developer, Node.js Developer, Web Components, BharatUI, Kolkata Developer"
-    />
-    <meta name="author" content="Kousik Chowdhury" />
-    <link rel="canonical" href="https://kousikchowdhury.in/" />
-
-    <!-- OPEN GRAPH (For Social Sharing) -->
-    <meta
-      property="og:title"
-      content="Kousik Chowdhury | Full-Stack Developer"
-    />
-    <meta
-      property="og:description"
-      content="Building high-performance full-stack web applications from the server to the pixel."
-    />
-    <meta
-      property="og:image"
-      content="https://pbs.twimg.com/profile_images/1976636582489636864/drEmQX-e_400x400.jpg"
-    />
-    <meta property="og:url" content="https://kousikchowdhury.in/" />
-    <meta property="og:type" content="website" />
-
-    <!-- FAVICON -->
-    <link rel="icon" href="fav.png" />
-
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- ICONS -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-
-    <!-- JSON-LD STRUCTURED DATA (Critical for Google to know exactly who you are) -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Kousik Chowdhury",
-        "jobTitle": "Full-Stack Developer",
-        "url": "https://kousikchowdhury.in",
-        "sameAs": [
-          "https://github.com/koushik-chowdhury",
-          "https://linkedin.com/in/kousik-chowdhury",
-          "https://x.com/csakoushik"
-        ],
-        "knowsAbout": [
-          "Full Stack Development",
-          "React",
-          "Node.js",
-          "Web Components",
-          "Cloud Architecture"
-        ]
-      }
-    </script>
-
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- Header -->
-    <header class="header">
-      <div class="container">
-        <nav class="nav">
-          <a href="/" class="logo">Kousik</a>
-          <div class="nav-links">
-            <a href="#work">Work</a>
-            <a href="#stack">Stack</a>
-            <a href="#contact">Contact</a>
-          </div>
-        </nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Kousik Chowdhury is a web developer building thoughtful interfaces, useful products and full-stack web applications. Explore selected projects, skills and contact details.">
+  <meta name="author" content="Kousik Chowdhury">
+  <link rel="canonical" href="https://kousikchowdhury.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kousik Chowdhury — Web Developer">
+  <meta property="og:description" content="I build thoughtful digital products, from polished interfaces to practical full-stack applications.">
+  <meta property="og:url" content="https://kousikchowdhury.in/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/115559246?v=4">
+  <title>Kousik Chowdhury — Web Developer</title>
+  <link rel="icon" href="fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Kousik Chowdhury",
+    "jobTitle":"Web Developer",
+    "url":"https://kousikchowdhury.in/",
+    "email":"mailto:csakoushik@gmail.com",
+    "sameAs":[
+      "https://github.com/koushik-chowdhury",
+      "https://linkedin.com/in/kousik-chowdhury",
+      "https://x.com/csakoushik"
+    ],
+    "knowsAbout":["JavaScript","React","Node.js","Express.js","MongoDB","Web Development","UI Development"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Kousik Chowdhury home"><span class="brand-mark">K</span><span>kousik<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
-    </header>
+    </nav>
+  </header>
 
-    <main>
-      <!-- HERO SECTION -->
-      <section class="hero">
-        <div class="container">
-          <div class="hero-layout">
-            <div class="hero-main">
-              <p class="hero-subtitle">
-                <span class="dot"></span> Full-Stack Developer
-              </p>
-              <h1 class="hero-title">
-                Kousik <br />
-                <span class="highlight">Chowdhury</span>
-              </h1>
-              <p class="hero-desc">
-                I architect digital ecosystems from the database to the pixel.
-                Specializing in React, Node.js, and cloud-native web components.
-              </p>
-              <div class="hero-actions">
-                <a href="#work" class="btn btn-primary">
-                  <span>View Work</span> <i class="fas fa-arrow-right"></i>
-                </a>
-                <a href="#contact" class="btn btn-outline">
-                  <span>Contact</span>
-                </a>
-              </div>
-            </div>
-
-            <div class="hero-side">
-              <!-- PROFILE IMAGE ADDED HERE -->
-              <div class="image-wrapper">
-                <img
-                  src="https://avatars.githubusercontent.com/u/115559246?v=4"
-                  alt="Kousik Chowdhury"
-                  class="hero-img"
-                />
-              </div>
-
-              <div class="hero-meta">
-                <p><i class="fas fa-map-pin"></i> Kolkata, India</p>
-                <p><i class="fas fa-clock"></i> Open for Freelance</p>
-                <p><i class="fas fa-envelope"></i> csakoushik@gmail.com</p>
-              </div>
-            </div>
+  <main id="main">
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> WEB DEVELOPER <span class="eyebrow-line"></span> INDIA</div>
+          <h1>I turn ideas into <span class="heading-accent">useful</span><br class="desktop-break"> digital experiences<span class="heading-dot">.</span></h1>
+          <p class="hero-lede">Hey, I'm Kousik — a developer who enjoys crafting clean interfaces, solving real problems and building products that are genuinely useful.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="mailto:csakoushik@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="hero-footnote"><span class="tiny-line"></span> Curious by nature. Building with purpose.</div>
         </div>
-      </section>
-
-      <!-- STACK SECTION -->
-      <section class="stack" id="stack">
-        <div class="container">
-          <div class="section-header reveal">
-            <h2 class="section-title">
-              Tech <span class="highlight">Stack</span>
-            </h2>
-            <p class="section-subtitle">The tools I build with daily.</p>
+        <aside class="hero-visual" aria-label="Profile">
+          <div class="portrait-frame">
+            <div class="portrait-top"><span>PROFILE / 001</span><span>AVAILABLE FOR OPPORTUNITIES</span></div>
+            <img src="https://avatars.githubusercontent.com/u/115559246?v=4" alt="Portrait of Kousik Chowdhury" class="portrait">
+            <div class="portrait-bottom"><span>KOUSIK CHOWDHURY</span><span>WEB DEVELOPER</span></div>
           </div>
+          <div class="orbit-note note-one"><span class="note-symbol">✳</span> BUILD / LEARN / REPEAT</div>
+          <div class="orbit-note note-two">DESIGN MINDFULLY <span>↗</span></div>
+        </aside>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
+    </section>
 
-          <div class="stack-grid">
-            <div class="stack-card reveal">
-              <h3>Frontend</h3>
-              <p>React, Next.js, TypeScript, Lit, Tailwind</p>
-            </div>
-            <div class="stack-card reveal">
-              <h3>Backend</h3>
-              <p>Node.js, Express, REST, GraphQL, PostgreSQL</p>
-            </div>
-            <div class="stack-card reveal">
-              <h3>Cloud & DevOps</h3>
-              <p>AWS, Docker, Supabase, MongoDB, CI/CD</p>
-            </div>
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div class="section-kicker"><span>01</span> / A LITTLE ABOUT ME</div>
+        <div class="intro-content">
+          <h2>I care about the details — and the bigger picture.</h2>
+          <p class="intro-text">I enjoy working across the web development process: shaping an idea, designing the experience, building the interface and connecting it to a reliable backend. I value readable code, thoughtful UX and steady improvement over unnecessary complexity.</p>
+          <div class="about-facts">
+            <div><span class="fact-label">FOCUS</span><strong>Frontend & full-stack development</strong></div>
+            <div><span class="fact-label">CURRENTLY EXPLORING</span><strong>Backend architecture & product building</strong></div>
+            <div><span class="fact-label">BASED IN</span><strong>West Bengal, India</strong></div>
           </div>
-        </div>
-      </section>
-
-      <!-- PROJECTS SECTION (Pure Text Style) -->
-      <section class="projects" id="work">
-        <div class="container">
-          <div class="section-header reveal">
-            <h2 class="section-title">
-              Featured <span class="highlight">Project</span>
-            </h2>
-            <p class="section-subtitle">A full-stack component ecosystem.</p>
-          </div>
-
-          <div class="project-card reveal">
-            <div class="project-info">
-              <div class="project-top">
-                <span class="project-badge">Full-Stack SaaS</span>
-                <span class="project-year">2025</span>
-              </div>
-              <h3 class="project-title">BharatUI</h3>
-              <p class="project-desc">
-                A modern, framework-agnostic web component library built with
-                Lit and powered by a robust Node.js backend. Deployed via NPM
-                with full cloud-native scalability.
-              </p>
-              <div class="project-tech">
-                <span>Lit</span>
-                <span>Node.js</span>
-                <span>MongoDB</span>
-                <span>Docker</span>
-              </div>
-              <div class="project-actions">
-                <a
-                  href="https://bharatui.com"
-                  target="_blank"
-                  class="btn btn-primary"
-                >
-                  <span>Live Demo</span>
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-                <a
-                  href="https://github.com/koushik-chowdhury"
-                  target="_blank"
-                  class="btn btn-outline"
-                >
-                  <i class="fab fa-github"></i> <span>Source Code</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT SECTION -->
-      <section class="contact" id="contact">
-        <div class="container">
-          <div class="contact-box reveal">
-            <div class="section-header">
-              <h2 class="section-title">
-                Let's <span class="highlight">Build</span>
-              </h2>
-              <p class="section-subtitle">
-                Have a project? Let's create something extraordinary.
-              </p>
-            </div>
-
-            <div class="contact-grid">
-              <a href="mailto:csakoushik@gmail.com" class="contact-item">
-                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                <div>
-                  <h4>Email</h4>
-                  <p>csakoushik@gmail.com</p>
-                </div>
-              </a>
-              <a
-                href="https://linkedin.com/in/kousik-chowdhury"
-                target="_blank"
-                class="contact-item"
-              >
-                <div class="contact-icon">
-                  <i class="fab fa-linkedin-in"></i>
-                </div>
-                <div>
-                  <h4>LinkedIn</h4>
-                  <p>Connect with me</p>
-                </div>
-              </a>
-              <a
-                href="https://github.com/koushik-chowdhury"
-                target="_blank"
-                class="contact-item"
-              >
-                <div class="contact-icon"><i class="fab fa-github"></i></div>
-                <div>
-                  <h4>GitHub</h4>
-                  <p>View my repos</p>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <p class="copyright">
-            © <span id="currentYear"></span> Kousik Chowdhury
-          </p>
         </div>
       </div>
-    </footer>
+    </section>
 
-    <script src="script.js" defer></script>
-  </body>
+    <section class="work section-pad" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker"><span>02</span> / SELECTED WORK</div><h2>Things I've been <span class="heading-accent">building.</span></h2></div>
+          <p>A selection of experiments, tools and product ideas. Each one is a chance to learn, solve a problem and improve my craft.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-bharat">
+              <div class="mock-browser"><div class="browser-bar"><i></i><i></i><i></i><span>bharatui.com</span></div><div class="mock-content"><div class="mock-brand">bharat<span>UI.</span></div><div class="mock-title">Components<br>made simple.</div><div class="mock-lines"><i></i><i></i></div><div class="mock-pills"><b></b><b></b><b></b></div></div></div>
+              <span class="visual-index">PROJECT / 01</span>
+            </div>
+            <div class="project-details"><div class="project-meta"><span>UI / COMPONENT ECOSYSTEM</span><span>01</span></div><h3>BharatUI</h3><p>A UI-focused project exploring reusable web components and a consistent developer experience. Built as an effort to make interface building more approachable.</p><div class="tag-list"><span>Web Components</span><span>JavaScript</span><span>UI Engineering</span></div><div class="project-links"><a href="https://bharatui.com" target="_blank" rel="noreferrer">Visit project <span>↗</span></a><a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-toolkit"><div class="toolkit-symbol">{ }</div><div class="toolkit-caption">SMALL UTILITIES.<br>BETTER WORKFLOWS.</div><span class="visual-index">PROJECT / 02</span></div>
+            <div class="project-details"><div class="project-meta"><span>DEVELOPER TOOLING</span><span>02</span></div><h3>Proto Toolkit</h3><p>A JavaScript utility project focused on extending everyday string workflows with practical helper methods.</p><div class="tag-list"><span>JavaScript</span><span>NPM</span><span>Utilities</span></div><div class="project-links"><a href="https://www.npmjs.com/search?q=proto-toolkit" target="_blank" rel="noreferrer">Explore package <span>↗</span></a><a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-learning"><div class="learning-window"><span class="window-label">LEARN / CREATE / GROW</span><strong>Learn<span>Hub</span></strong><div class="learning-bars"><i></i><i></i><i></i></div><small>YOUR LEARNING SPACE</small></div><span class="visual-index">PROJECT / 03</span></div>
+            <div class="project-details"><div class="project-meta"><span>LEARNING PLATFORM CONCEPT</span><span>03</span></div><h3>LearnHub</h3><p>A digital learning platform concept with authentication, learner profiles and course-oriented dashboards, built around a frontend-first workflow.</p><div class="tag-list"><span>JavaScript</span><span>Supabase</span><span>Authentication</span></div><div class="project-links"><a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-biodata"><div class="paper-stack"><span>PERSONAL DETAILS</span><strong>Profile<br>made personal.</strong><i></i><i></i><i></i><b>PDF ↗</b></div><span class="visual-index">PROJECT / 04</span></div>
+            <div class="project-details"><div class="project-meta"><span>FRONTEND PRODUCT</span><span>04</span></div><h3>Marriage Biodata Maker</h3><p>A browser-based product concept for creating clean, customizable Indian marriage biodata documents with language and template options.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PDF</span></div><div class="project-links"><a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></div>
+          </article>
+        </div>
+        <p class="work-note"><span>↗</span> More experiments and repositories are available on <a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer">GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="skills section-pad" id="skills">
+      <div class="container">
+        <div class="section-kicker"><span>03</span> / TOOLS & TECHNOLOGIES</div>
+        <div class="skills-heading"><h2>The tools behind<br>the <span class="heading-accent">work.</span></h2><p>I choose tools based on the problem, keep learning as I build, and focus on understanding the fundamentals.</p></div>
+        <div class="skills-grid">
+          <div class="skill-group"><span class="skill-number">01</span><h3>Frontend</h3><p>Building responsive, accessible and intuitive user interfaces.</p><div class="skill-tags"><span>HTML</span><span>CSS / SCSS</span><span>JavaScript</span><span>React</span><span>Tailwind CSS</span></div></div>
+          <div class="skill-group"><span class="skill-number">02</span><h3>Backend</h3><p>Creating APIs and working with application logic and data.</p><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Mongoose</span><span>REST APIs</span></div></div>
+          <div class="skill-group"><span class="skill-number">03</span><h3>Platforms & tools</h3><p>Tools that support development, collaboration and delivery.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Supabase</span><span>Firebase</span><span>VS Code</span><span>Postman</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-layout">
+        <div><div class="section-kicker"><span>04</span> / HAVE SOMETHING IN MIND?</div><h2>Let's make<br>something <span class="heading-accent">meaningful.</span></h2><p class="contact-copy">Have an opportunity, an idea or just want to talk about building for the web? My inbox is open.</p><a class="button button-primary contact-button" href="mailto:csakoushik@gmail.com">Say hello <span>↗</span></a></div>
+        <div class="contact-links">
+          <a href="mailto:csakoushik@gmail.com"><span class="contact-label">EMAIL</span><strong>csakoushik@gmail.com</strong><span class="contact-arrow">↗</span></a>
+          <a href="https://github.com/koushik-chowdhury" target="_blank" rel="noreferrer"><span class="contact-label">GITHUB</span><strong>Explore my repositories</strong><span class="contact-arrow">↗</span></a>
+          <a href="https://linkedin.com/in/kousik-chowdhury" target="_blank" rel="noreferrer"><span class="contact-label">LINKEDIN</span><strong>Let's connect professionally</strong><span class="contact-arrow">↗</span></a>
+          <a href="https://x.com/csakoushik" target="_blank" rel="noreferrer"><span class="contact-label">X / TWITTER</span><strong>@csakoushik</strong><span class="contact-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">K</span><span>kousik<span class="brand-period">.</span></span></a><span>Designed & built with care.</span><span>© <span id="current-year"></span> Kousik Chowdhury</span><a class="back-top" href="#top">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js" defer></script>
+</body>
 </html>
